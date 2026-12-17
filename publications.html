@@ -47,12 +47,13 @@
         </article>
 
         <article class="paper">
-          <div class="paper-year">2026</div>
+          <div class="paper-year">2026 Dec</div>
           <div>
             <h3>LFR-GAN: Identity-Aware Latent Fingerprint Restoration</h3>
             <p class="authors">Binh An Nguyen, <strong>Van An Vu</strong>, Luong Uy Nguyen, Tuan Linh Dang</p>
-            <p class="venue">Under review</p>
+            <p class="venue">Accepted Neurocomputing (Q1)</p>
             <div class="tags"><span>Biometrics</span><span>Security</span></div>
+            <p class="abstract"><strong>Abstract:</strong> Latent fingerprint enhancement can improve ridge visibility, but unconstrained restoration may also introduce or relocate structure that affects minutiae-based comparison. We present \lfrgan, an evidence-constrained enhancer built on an AdaptiveClarifier generator. Its principal rendering path performs bounded contrast modulation around an input-derived reference, while a small quality- and evidence-gated correction is permitted in low-quality repair gaps. A frozen reconstruction prior and a deterministic 12-channel Evidence Pyramid provide image-derived guidance. During training, EFS quality and minutiae maps, together with available core/delta annotations encoded through a Singularity Field, provide additional region- and structure-aware guidance. At inference, the trained enhancer operates on the latent image without examiner-provided EFS attributes. A minutiae-aware discriminator, which receives neither the latent–exemplar correspondence nor an identity condition, takes clean exemplar impressions as real samples and enhanced latents as fake samples. The adversarial term therefore matches the clean-fingerprint distribution, while content retention is carried by the constrained rendering and by losses defined on the latent itself. On NIST SD302, 487 probes enhanced using image-only inference are searched against a 1{,}999-image gallery. No EFS annotations of the evaluation probes are supplied to the enhancer. \lfrgan obtains competitive RQI ($0.811$), the lowest FMC$_{\mathrm{GT}}$ ($6.3$), and a KID ($0.165$) tied with the strongest baseline. With the dense DMD matcher it is the only tested deep enhancer that improves on the raw latent across all reported metrics, raising Rank-1 from $0.608$ to $0.706$, verification AUC from $0.796$ to $0.897$, and the fraction of probes yielding a usable genuine score from $83\%$ to $96\%$. These results support evaluating image quality and matcher performance as separate axes when assessing evidence-constrained latent fingerprint enhancement, and position the contribution as a complete operational pipeline.</p>
           </div>
         </article>
 
