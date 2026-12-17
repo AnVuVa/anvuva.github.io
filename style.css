@@ -269,6 +269,21 @@ section { padding: 105px 0; }
   line-height: 1.65;
 }
 
+.abstract-more { max-width: 900px; margin-top: 10px; }
+.abstract-more summary {
+  display: inline-block;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+  border-bottom: 1px solid currentColor;
+  list-style: none;
+}
+.abstract-more summary::-webkit-details-marker { display: none; }
+.abstract-more summary::after { content: " +"; }
+.abstract-more[open] summary::after { content: " −"; }
+.abstract-more .abstract { margin-top: 10px; }
+
 .paper-links { margin-top: 18px; }
 .paper-links a {
   font-size: 12px;
